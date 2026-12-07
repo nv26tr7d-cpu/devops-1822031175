@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Biến môi trường (KHÔNG push lên GitHub)
+.env
+.env.*
+!.env.example
+
+# File người dùng tải lên (giữ lại .gitkeep để tồn tại thư mục)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Build
+client/dist/
+
+# Logs & hệ thống
+*.log
+.DS_Store
+.vscode/
+.idea/
